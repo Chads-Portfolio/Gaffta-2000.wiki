@@ -1,4 +1,4 @@
-This is a sample for API Documentation.
+Sample API Documentation.
 
 # Sample of API Documentation from USTA
 ## Overview
@@ -10,3 +10,20 @@ The `POST /customers` endpoint allows external applications to create a new cust
 POST /customers
 Base URL: https://dev-services.usta.com/dev/v1/
 ```
+
+## Authentication
+
+This endpoint requires a valid Cognito access token with the scope: 
+
+```
+api-customer/customer:create
+```
+
+## Request Body
+
+The request body must include a `customerPostDto` object. This object contains the customer’s personal information, address details, and optional district/section metadata.
+
+## customerPostDto Fields
+
+| **Field** | **Type** | **Required**| **Description**|
+| ----------| 

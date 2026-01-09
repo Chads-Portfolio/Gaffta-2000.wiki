@@ -45,7 +45,7 @@ The request body must include a `customerPostDto` object. This object contains t
 
 ## Responses
 
-### 200 OK
+**200 OK**
 
 A successful request returns a unique USTA customer identifier.
 

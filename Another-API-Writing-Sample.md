@@ -7,7 +7,6 @@ The `POST /customers` endpoint allows external applications to create a new cust
 
 ## Endpoint
 ```POST /customers
-Base URL: https://dev-services.usta.com/dev/v1/```
+Base URL: https://dev-services.usta.com/dev/v1/
 
 
-These API's Power the Credential Management Systems for the US OPen

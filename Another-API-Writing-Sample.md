@@ -59,5 +59,5 @@ A successful request returns a unique USTA customer identifier.
 
 Common error scenarios include:
 
-* ### 400 Bad Request ### - Missing required fields or invalid JSON
-* ### 401 Unathorized ### - Missing or invalid Cognito token
+* **400 Bad Request** - Missing required fields or invalid JSON
+* 401 Unauthorized - Missing or invalid Cognito token

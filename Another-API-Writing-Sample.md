@@ -26,4 +26,5 @@ The request body must include a `customerPostDto` object. This object contains t
 ## customerPostDto Fields
 
 | **Field** | **Type** | **Required**| **Description**|
+
 | ----------| 

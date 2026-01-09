@@ -30,8 +30,7 @@ The request body must include a `customerPostDto` object. This object contains t
 | `firstname`| string | Yes | Max 50 characters |
 
 
-
-##Example Request
+## Example Request
 
 ```json
 {
@@ -41,4 +40,4 @@ The request body must include a `customerPostDto` object. This object contains t
 }
 ```
 
-##Responses
+## Responses

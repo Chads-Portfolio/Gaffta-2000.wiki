@@ -39,6 +39,6 @@ The request body must include a `customerPostDto` object. This object contains t
   "lastName": "Doe",
   "email": "jane.doe@example.com"
 }
-
+```
 
 ##Responses

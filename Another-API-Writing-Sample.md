@@ -27,7 +27,10 @@ The request body must include a `customerPostDto` object. This object contains t
 
  | Field | Type | Required | Description |
 |------|-----|--------|--------| 
-| `firstname`| string | Yes | Max 50 characters |
+| `firstName`| string | Yes | Max 50 characters |
+| `lastName` | string | Yes | Customer's legal last name |
+| `dateOfBirth` | string | Yes | Date of birth in ISO format |
+| `gender` | string | No | Gender identifier |
 
 
 ## Example Request

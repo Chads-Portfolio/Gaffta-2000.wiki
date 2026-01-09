@@ -27,4 +27,9 @@ The request body must include a `customerPostDto` object. This object contains t
 
 | **Field** | **Type** | **Required**| **Description**|
 
-| ----------| 
+| `firstname`|
+
+
+ | Field | Type | Required | Description |
+|------|------|----------|-------------|
+| `firstName` | string | Yes | Max 50 characters |

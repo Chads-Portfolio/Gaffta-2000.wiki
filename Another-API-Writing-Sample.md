@@ -46,3 +46,18 @@ The request body must include a `customerPostDto` object. This object contains t
 ## Responses
 
 ### 200 OK
+
+A successful request returns a unique USTA customer identifier.
+
+```json
+{
+  "uaid": 201800000
+}
+```
+
+### Error Handling
+
+Common error scenarios include:
+
+* ### 400 Bad Request ### - Missing required fields or invalid JSON
+* ### 401 Unathorized ### - Missing or invalid Cognito token

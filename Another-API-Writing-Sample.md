@@ -60,4 +60,6 @@ A successful request returns a unique USTA customer identifier.
 Common error scenarios include:
 
 * **400 Bad Request** - Missing required fields or invalid JSON
-* 401 Unauthorized - Missing or invalid Cognito token
+* **401 Unauthorized** - Missing or invalid Cognito token
+* **403 Forbidden** - Token lacks required scope
+* **500 Internal Server Error** - Unexpected server failure

@@ -30,6 +30,15 @@ The request body must include a `customerPostDto` object. This object contains t
 | `firstname`| string | Yes | Max 50 characters |
 
 
- | Field | Type | Required | Description |
-|------|------|----------|-------------|
-| `firstName` | string | Yes | Max 50 characters |
+
+##Example Request
+
+```json
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane.doe@example.com"
+}
+
+
+##Responses

@@ -73,4 +73,5 @@ Tracking Lookup** screen is next.
 
 <img width="519" height="267" alt="image" src="https://github.com/user-attachments/assets/b90b7b9c-8601-40e1-959a-4d78a7e5e9f8" />
 
-- Click the Calendar Icon in the <u>Date Generated</u> (From) box—select the previous business day.  
+- Click the Calendar Icon in the <u>Date Generated (From)</u> box—*select the previous business day*.  
+- Click the Calendar Icon in the <u>Date Generated (To)</u> box-*select the current business day*.

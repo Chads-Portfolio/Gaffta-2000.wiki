@@ -1,4 +1,4 @@
 | Procedure Name | Communication Monitoring Procedure |
 | :--------------- | ----------------------------- |
-| Procedure Number |    |
-| Procedure Contact | |
+| Procedure Number | xxx |
+| Procedure Contact | xxx |

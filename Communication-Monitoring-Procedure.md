@@ -6,17 +6,29 @@
 | Related Policy | xxx |
 | Effective Date | xxx | 
 
-## Overview
-### Introduction 
+## 1 Overview
+### 1.1 Introduction 
 
 JQP uses the Communication Engine technologies to generate outgoing communications sent to JQP 
 Members—JQP uses the vendor Twilio to manages SMS messages sent to Members. These 
-pensionrelated communications are daily generated and sent to Members for a variety of reasons. 
+pension related communications are daily generated and sent to Members for a variety of reasons. 
 Sometimes the Communication Engine and Twilio fail to generate and/or send the communications 
 to the Members this requires IT Operations to monitor and open a Service Now ticket when this 
 occurs. The Service Now tickets are reviewed by the Production Support Team who also determines 
 the resolution for each Service Now ticket opened by IT Operations for the communications failures. 
 If the Production Support Team determine that the communications failures include Member-facing 
-communications, they email the Office of Operations Help Desk—carbon copying Kavita Kanwar the 
+communications, they email the Office of Operations Help Desk—carbon copying the 
 Director of Office of Operations. Office of Operations coordinates the Member-facing 
 communications and resolution efforts.  
+
+## Purpose
+The purpose of this document is to provide IT Operations a procedural guide to monitor and 
+manage the failed outgoing communications intended for TRS Members. The document includes the 
+following sections: Frequency, Definitions, Roles & Responsibilities, Procedure, and an Appendix.
+
+## Frequency
+IT Ops will monitor the status of outgoing communications at 8 am and 4 pm each business day. 
+
+## Key Peformance Indicators
+Monitoring for communication failures is completed every business day at 8 am and 4 pm 
+Service Now tickets are opened within the same business day. 

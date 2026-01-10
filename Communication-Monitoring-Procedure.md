@@ -23,7 +23,7 @@ communications and resolution efforts.
 
 ### 1.2 Purpose
 The purpose of this document is to provide IT Operations a procedural guide to monitor and 
-manage the failed outgoing communications intended for TRS Members. The document includes the 
+manage the failed outgoing communications intended for JQP Members. The document includes the 
 following sections: Frequency, Definitions, Roles & Responsibilities, Procedure, and an Appendix.
 
 ### 1.3 Frequency
@@ -34,8 +34,17 @@ Monitoring for communication failures is completed every business day at 8 am an
 Service Now tickets are opened within the same business day. 
 
 ### 1.5 Definitions
+| Term | Definition |
+| ------- | --------- |
+| SMS | Short Message Service |
+| Twilio | The Vendor which JQP uses to process SMS messages for Members. |
+| Communication Engine | The catchall term used by JQP to define the technologies used in the generation of printed letter/email/receipt for Members.|
 
+## 2 Roles and Responsibilities
 | Role | Unit | Responsibility |
 | ----- | ----- | ---------- |
 | IT Ops Associate | IT Operations | To monitor communication engine, SMS, and call failures. Open Service Now ticket (Get Help> Report ASPEN issue).|
 | Production Support Associate | IT Enterprise Applications | To resolve technical issues related to failures in the generation, printing and sending of outgoing communications. Notifying by email the OOHD for member-facing issues. |
+| Office of Operations Help Desk | Office of Operations | To manage member-facing issues associated with communication engine failures. |
+
+## 3 Overview of Steps

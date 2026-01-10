@@ -70,3 +70,7 @@ and 4 pm each business day. They will monitor the **Failed** and **Pending** com
 - Log onto APSEN 8 am and 4 pm
 - Click **Communication**>**Communication Tracking Lookup** in the task bar. The **Communication 
 Tracking Lookup** screen is next. 
+
+<img width="519" height="267" alt="image" src="https://github.com/user-attachments/assets/b90b7b9c-8601-40e1-959a-4d78a7e5e9f8" />
+
+- Click the Calendar Icon in the Date Generated (From) box—select the previous business day.  

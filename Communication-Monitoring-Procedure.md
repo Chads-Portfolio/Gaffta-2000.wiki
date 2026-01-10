@@ -21,14 +21,21 @@ communications, they email the Office of Operations Help Desk—carbon copying t
 Director of Office of Operations. Office of Operations coordinates the Member-facing 
 communications and resolution efforts.  
 
-## Purpose
+## 1.2 Purpose
 The purpose of this document is to provide IT Operations a procedural guide to monitor and 
 manage the failed outgoing communications intended for TRS Members. The document includes the 
 following sections: Frequency, Definitions, Roles & Responsibilities, Procedure, and an Appendix.
 
-## Frequency
+## 1.3 Frequency
 IT Ops will monitor the status of outgoing communications at 8 am and 4 pm each business day. 
 
-## Key Peformance Indicators
+## 1.4 Key Peformance Indicators
 Monitoring for communication failures is completed every business day at 8 am and 4 pm 
 Service Now tickets are opened within the same business day. 
+
+## 1.5 Definitions
+
+| Role | Unit | Responsibility |
+| ----- | ----- | ---------- |
+| IT Ops Associate | IT Operations | To monitor communication engine, SMS, and call failures.  
+Open Service Now ticket (Get Help> Report ASPEN issue). |

@@ -33,7 +33,9 @@ Name of repository is CredManagement.
 HTTPS Git clone link: https://git-example
 > [!Important] 
 > This link does not open in the browser but clones the repository.
+
 > **Note:** This is a simple callout using a blockquote.
+
 **Note**  
 This is a highlighted note without a box.
 

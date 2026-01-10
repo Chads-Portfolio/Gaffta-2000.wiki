@@ -68,14 +68,13 @@ xxx
 1.	Clone the current Git main (master) branch using this url: https://git.example.
 2.	Restore the following SQL server database backups from the staging environment to the local environment:
     - CredentialManagement database 
-``` - CredentialRequest database
-> > - Reach out to DevOps team if requiring assistance with backup.
+    - CredentialRequest database
+     - Reach out to DevOps team if requiring assistance with backup.
 3.	Change the connection strings CredentialsSystemConnectionString and CredOnline in web.config file to refer to local environment.
-- Point CredentialsSystemConnectionString should to local CredentialManagement database
-- Point CredOnline to local CredentialRequest database
+    - Point CredentialsSystemConnectionString should to local CredentialManagement database
+    - Point CredOnline to local CredentialRequest database
 4.	Change connection string to local CredentialManagement database in appsetting.json for API project
 5.	"ConnectionStrings": {
-6.	    "DbConnection": "Data Source=(local);Initial Catalog=CredentialManagement;Integrated Security=True"
-  },
+6.	    "DbConnection": 
 7.	Get AWS credentials from USTA AWS Console
 

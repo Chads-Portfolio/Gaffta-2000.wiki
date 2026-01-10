@@ -56,3 +56,17 @@ Service Now tickets are opened within the same business day.
 The following procedures provide steps to monitor and manage issues related to failures 
 associated with the generation, printing and delivering of the following TRS outgoing 
 communications: Standard Mail, Email, SMS and Calls (Voice). 
+
+### 4.1 Communication Tracking
+
+The Communication Tracking Lookup screen displays the statuses of the outbound 
+communications which JQP sends to Members. The Communication Engine generates and prints 
+or sends communications to Members via standard mail and email. When the Communication 
+Engine fails to generate or send an outgoing communication, this is indicated on the  
+Communication Tracking Lookup screen, and requires an IT Operations Associate to open a 
+Service Now ticket. This process requires an operator to monitor communication failures at 8 am 
+and 4 pm each business day. They will monitor the **Failed** and **Pending** communications.  
+
+- Log onto APSEN 8 am and 4 pm
+- Click **Communication**>**Communication Tracking Lookup** in the task bar. The **Communication 
+Tracking Lookup** screen is next. 

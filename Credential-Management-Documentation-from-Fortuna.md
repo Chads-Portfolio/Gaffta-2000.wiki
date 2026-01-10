@@ -32,7 +32,7 @@ The source code is stored in AWS Code Commit, on the right you will see links to
 Name of repository is CredManagement.
 HTTPS Git clone link: https://git-example
 > [!Important] 
-This link does not open in the browser but clones the repository.
+> This link does not open in the browser but clones the repository.
 
 ## 2. Architecture
 

@@ -80,3 +80,8 @@ Tracking Lookup** screen is next.
 
 <img width="675" height="347" alt="image" src="https://github.com/user-attachments/assets/707acc20-5a48-4831-b5a7-15c5c5d87d69" />
 
+- Note: The user can Drag and drop columns onto the filter to arrange the communications by their status.
+- Open a Service Now ticket when status reads **Failed**, and indicate the **Failed** status in the 
+Service Now ticket.
+- Open a Service Now ticket for the **Pending** <u>only after the 4 pm check.</u> Note: Sometimes the Communication Engine requires more time to process the outgoing communications. 
+

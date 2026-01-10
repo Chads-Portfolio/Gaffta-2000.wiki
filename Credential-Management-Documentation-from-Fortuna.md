@@ -29,4 +29,14 @@ The source code is stored in AWS Code Commit, on the right you will see links to
 
 <img width="618" height="490" alt="image" src="https://github.com/user-attachments/assets/bbf2c065-e67f-4683-9854-ddbbfc79dbc5" />
 
+Name of repository is CredManagement.
+HTTPS Git clone link: https://git-example
+> [!Important] 
+This link does not open in the browser but clones the repository.
+
+## 2. Architecture
+
+<img width="625" height="469" alt="image" src="https://github.com/user-attachments/assets/b097de8d-80fa-40f5-ba59-4c71cb1c4b45" />
+
+
 

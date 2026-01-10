@@ -67,9 +67,9 @@ xxx
 ### 3.1 Local Development
 1.	Clone the current Git main (master) branch using this url: https://git.example.
 2.	Restore the following SQL server database backups from the staging environment to the local environment:
-- CredentialManagement database 
-- CredentialRequest database
-- - Reach out to DevOps team if requiring assistance with backup.
+> - CredentialManagement database 
+> - CredentialRequest database
+> > - Reach out to DevOps team if requiring assistance with backup.
 3.	Change the connection strings CredentialsSystemConnectionString and CredOnline in web.config file to refer to local environment.
 - Point CredentialsSystemConnectionString should to local CredentialManagement database
 - Point CredOnline to local CredentialRequest database

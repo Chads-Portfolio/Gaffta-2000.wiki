@@ -75,3 +75,8 @@ Tracking Lookup** screen is next.
 
 - Click the Calendar Icon in the <u>Date Generated (From)</u> box—*select the previous business day*.  
 - Click the Calendar Icon in the <u>Date Generated (To)</u> box-*select the current business day*.
+- Note: It is important to enter the current business day in the <u>Date Generated (To)</u> because it excludes the current business day’s communications.
+- Click <u>Outgoing Status Group</u> dropdown, select **Failed** and click Search to trigger the Search Results. Note: Repeat step to view the **Pending** status. 
+
+<img width="509" height="264" alt="image" src="https://github.com/user-attachments/assets/707acc20-5a48-4831-b5a7-15c5c5d87d69" />
+

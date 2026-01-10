@@ -53,5 +53,15 @@ Credential Management API application is used to get data from CredentialManagem
 #### Databases
 MS SQL Databases / Credential Management DB and Credential Request DB / Credential Management API application used for CredentialManagement DB only.
 
+#### Cred Scanning API
+xxx
+
+### 2.1 Dependencies
+xxx
+
+### 2.2 Technology Stack
+xxx
+
+
 
 

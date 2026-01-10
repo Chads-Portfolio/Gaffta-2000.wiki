@@ -74,7 +74,10 @@ xxx
     - Point CredentialsSystemConnectionString should to local CredentialManagement database
     - Point CredOnline to local CredentialRequest database
 4.	Change connection string to local CredentialManagement database in appsetting.json for API project
-5.	"ConnectionStrings": {
-6.	    "DbConnection": 
+5.	"ConnectionStrings": 
+6.    "DbConnection": 
 7.	Get AWS credentials from USTA AWS Console
 
+<img width="588" height="470" alt="image" src="https://github.com/user-attachments/assets/71bfbb52-fc36-4c7d-96f2-d54beb61556e" />
+
+8. Configure AWS Credentials in _**web.config**_ file.

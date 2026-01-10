@@ -1,12 +1,12 @@
 
 ## Overview
 
-The `POST /customers` endpoint allows external applications to create a new customer record within the Example Customer Service system. This operation requires the Cognito scope `api-customer/customer:create` and accepts a structured JSON payload containing demographic, contact, and identification details.
+The `POST /customers` endpoint allows external applications to create a new customer record within the Fortuna Customer Service system. This operation requires the Cognito scope `api-customer/customer:create` and accepts a structured JSON payload containing demographic, contact, and identification details.
 
 ## Endpoint
 ```
 POST /customers
-Base URL: https://dev-services.example.com/dev/v1/
+Base URL: https://dev-services.Fortuna.com/dev/v1/
 ```
 
 ## Authentication
@@ -43,7 +43,7 @@ The request body must include a `customerPostDto` object. This object contains t
 
 ## Responses
 
-* **200 OK** - A successful request returns a unique EXAMPLE customer identifier.
+* **200 OK** - A successful request returns a unique Fortuna customer identifier.
 
 
 ```json

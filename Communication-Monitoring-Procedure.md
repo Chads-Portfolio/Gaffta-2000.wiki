@@ -48,3 +48,11 @@ Service Now tickets are opened within the same business day.
 | Office of Operations Help Desk | Office of Operations | To manage member-facing issues associated with communication engine failures. |
 
 ## 3 Overview of Steps
+
+1. Communication Tracking
+
+## 4 Procedure 
+
+The following procedures provide steps to monitor and manage issues related to failures 
+associated with the generation, printing and delivering of the following TRS outgoing 
+communications: Standard Mail, Email, SMS and Calls (Voice). 

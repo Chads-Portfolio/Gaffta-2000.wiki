@@ -24,5 +24,9 @@ To get source code you will need to:
 4. Go to Management Controls
 
 <img width="620" height="126" alt="image" src="https://github.com/user-attachments/assets/1e02cbd1-fce6-4cc2-9893-0463a4b06136" />
+
 The source code is stored in AWS Code Commit, on the right you will see links to clone the repository (HTTPS, SSH).
+
+<img width="618" height="490" alt="image" src="https://github.com/user-attachments/assets/bbf2c065-e67f-4683-9854-ddbbfc79dbc5" />
+
 

@@ -40,6 +40,20 @@ HTTPS Git clone link: https://git-example
 > This is a note contained inside a box.
 
 
+> [!NOTE]
+> This entire note is inside a box.
+> It will render with a border, shading, and a NOTE label.
+
+
+> ┌───────────────────────────────
+> │ This is a note inside a plain box.
+> └───────────────────────────────
+
+
+> **Note**
+> This is inside a simple container-style block.
+
+
 
 
 

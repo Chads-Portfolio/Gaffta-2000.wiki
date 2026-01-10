@@ -38,3 +38,4 @@ Service Now tickets are opened within the same business day.
 | Role | Unit | Responsibility |
 | ----- | ----- | ---------- |
 | IT Ops Associate | IT Operations | To monitor communication engine, SMS, and call failures. Open Service Now ticket (Get Help> Report ASPEN issue).|
+| Production Support Associate | IT Enterprise Applications | To resolve technical issues related to failures in the generation, printing and sending of outgoing communications. Notifying by email the OOHD for member-facing issues. |

@@ -4,9 +4,13 @@ The Credential Management System (CMS) serves three primary purposes within Fort
 2.	CMS is the hub for other systems to poll. CMS is the Source System of Record (SSoR) for the Meal Allowance program; Access Control Scanning (Cred Scanning); Credential Request System; Media Import (3rd party Media Access Control Management by Sports Systems); Player Registration; Practice Court Application; Tennis Integrity; Ballpersons System, as well as minor systems such as the Salon system. 
 3.	CMS is the management hub for several applications, including the Meal Allowance Program; Cred Scanning; and Media Import process.
 
-#### 1.1 Business Requirements
+### 1.1 Business Requirements
 
-The attached documents provide informational resources for system administrators to manage the Credential Management System during the US Open. Also attached are technology and business run-books specific to application.
+The attached documents provide informational resources for system administrators to manage the Credential Management System during the Fortuna Open. Also attached are technology and business run-books specific to application.
 - Credentials Systems Overview
 - Credential Management Admin Guide
 - Printer Guide
+
+#### 1.1.2 Credential Management Escalation Run-books
+
+- Fortuna Open-Credential Management Run-Book 

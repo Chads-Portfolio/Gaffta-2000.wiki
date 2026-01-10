@@ -36,6 +36,10 @@ HTTPS Git clone link: https://git-example
 > **Note:** This link does not open in the browser but clones the repository.
 
 
+> [!NOTE]
+> This is a note contained inside a box.
+
+
 
 
 

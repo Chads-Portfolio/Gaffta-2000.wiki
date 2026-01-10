@@ -71,12 +71,12 @@ and 4 pm each business day. They will monitor the **Failed** and **Pending** com
 - Click **Communication**>**Communication Tracking Lookup** in the task bar. The **Communication 
 Tracking Lookup** screen is next. 
 
-<img width="519" height="267" alt="image" src="https://github.com/user-attachments/assets/b90b7b9c-8601-40e1-959a-4d78a7e5e9f8" />
+<img width="675" height="347" alt="image" src="https://github.com/user-attachments/assets/b90b7b9c-8601-40e1-959a-4d78a7e5e9f8" />
 
 - Click the Calendar Icon in the <u>Date Generated (From)</u> box—*select the previous business day*.  
 - Click the Calendar Icon in the <u>Date Generated (To)</u> box-*select the current business day*.
 - Note: It is important to enter the current business day in the <u>Date Generated (To)</u> because it excludes the current business day’s communications.
 - Click <u>Outgoing Status Group</u> dropdown, select **Failed** and click Search to trigger the Search Results. Note: Repeat step to view the **Pending** status. 
 
-<img width="509" height="264" alt="image" src="https://github.com/user-attachments/assets/707acc20-5a48-4831-b5a7-15c5c5d87d69" />
+<img width="675" height="347" alt="image" src="https://github.com/user-attachments/assets/707acc20-5a48-4831-b5a7-15c5c5d87d69" />
 

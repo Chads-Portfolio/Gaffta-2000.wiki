@@ -11,6 +11,18 @@ The attached documents provide informational resources for system administrators
 - Credential Management Admin Guide
 - Printer Guide
 
-#### 1.1.2 Credential Management Escalation Run-books
+#### 1.1.2 Credential Management Escalation Run books
 
-- Fortuna Open-Credential Management Run-Book 
+- Fortuna Open-Credential Management Runbook 
+
+### 1.2 Source Code
+To get source code you will need to:
+
+1. Go to Fortuna AWS
+2. Authenticate with your Fortuna AWS Credentials
+3. Select "Solutions Support" AWS Account in the list
+4. Go to Management Controls
+
+<img width="620" height="126" alt="image" src="https://github.com/user-attachments/assets/1e02cbd1-fce6-4cc2-9893-0463a4b06136" />
+The source code is stored in AWS Code Commit, on the right you will see links to clone the repository (HTTPS, SSH).
+

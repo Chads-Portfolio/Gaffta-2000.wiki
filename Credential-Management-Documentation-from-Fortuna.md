@@ -36,22 +36,8 @@ HTTPS Git clone link: https://git-example
 > **Note:** This link does not open in the browser but clones the repository.
 
 
-> [!NOTE]
-> This is a note contained inside a box.
 
 
-> [!NOTE]
-> This entire note is inside a box.
-> It will render with a border, shading, and a NOTE label.
-
-
-> ┌───────────────────────────────
-> │ This is a note inside a plain box.
-> └───────────────────────────────
-
-
-> **Note**
-> This is inside a simple container-style block.
 
 
 
@@ -60,6 +46,12 @@ HTTPS Git clone link: https://git-example
 ## 2. Architecture
 
 <img width="625" height="469" alt="image" src="https://github.com/user-attachments/assets/b097de8d-80fa-40f5-ba59-4c71cb1c4b45" />
+
+#### API
+Credential Management API application is used to get data from CredentialManagement databaseWeb UI.
+
+#### Databases
+MS SQL Databases / Credential Management DB and Credential Request DB / Credential Management API application used for CredentialManagement DB only.
 
 
 

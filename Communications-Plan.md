@@ -1,3 +1,13 @@
+### Purpose
+This communications plan defines who communicates what, when, how, and why during complex programs or incidents. It supports executive oversight, operational execution, legal and regulatory compliance, and coordinated internal and external messaging.
+
+### Objectives
+- Ensure timely, accurate, and role‑appropriate communication
+- Maintain executive visibility and decision support
+- Support legal, regulatory, and risk obligations
+- Enable consistent internal and external messaging
+- Reduce communication risk and ambiguity
+
 | Name | Role | Trigger | Objective | Message Focus | Channel | Owner | Approver | Cadence | Dependencies | Risks | Metrics
 |---|---|---|---|---|----|----|----|-----|----|----|----|
 | CISO | Executive decision-making | High severity incident | Phone, Secure Chat |

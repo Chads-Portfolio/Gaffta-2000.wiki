@@ -8,6 +8,7 @@ This communications plan defines who communicates what, when, how, and why durin
 - Enable consistent internal and external messaging
 - Reduce communication risk and ambiguity
 
+### Communications Matrix
 | Name | Role | Trigger | Objective | Message Focus | Channel | Owner | Approver | Cadence | Dependencies | Risks | Metrics
 |---|---|---|---|---|----|----|----|-----|----|----|----|
 | CISO | Executive decision-making | High severity incident | Phone, Secure Chat |

@@ -12,9 +12,9 @@ This communications plan defines who communicates what, when, how, and why durin
 | Name | Role | Trigger | Objective | Message Focus | Channel | Owner | Approver | Cadence | Dependencies | Risks | Metrics
 |---|---|---|---|---|----|----|----|-----|----|----|----|
 | Randy Khan | IT Operations Director | Incident, Major Change, Outage | Operational coordination | System status, priorities | Ops call, email | IT Ops Director | CIO | Daily | Incident details | Conflicting actions, Competing priorities | SLA, KPI |
-| Mark Feldman | ITSM Lead | Incident, Service Degradation | Email, Meeting |
-| Sofia Ramirez | Network Operations Manager | Network Outage, Performance Degradation | Pager Ticket |
-| Daniel Connors | Cloud Infrastructure Manager | Cloud Incident, Capacity Threshold | 
+| Mark Feldman | ITSM Lead | Incident, Service Degradation | Service management | Ticket, escalations | _ServiceNow_ | ITSM Lead | IT Ops Director | Continuous | Logging | Missed handoffs | Resolution time
+| Sofia Ramirez | Network Operations Manager | Network Outage, Performance Degradation | Network stability, uptime, downtime | Connectivity issues | Teams chat, Ops call | Network Operations | IT Ops Director | Real-time | Access readiness | Misconfiguration 
+| Daniel Connors | Cloud Infrastructure Manager | Cloud Incident, Capacity Threshold | Cost overruns, system downtime
 | Evan Brooks | Systems Engineering Lead | Patch Cycle, Infrastructure Incident |
 | Linda Park | Endpoint Management Lead | Endpoint Compliance, Security Event | 
 | Noah Bennett | IAM Lead | Access Incident, Privilege Change |

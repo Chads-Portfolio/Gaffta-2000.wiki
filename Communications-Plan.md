@@ -14,7 +14,7 @@ This communications plan defines who communicates what, when, how, and why durin
 | Randy Khan | IT Operations Director | Randy@example.com | Incident, Major Change, Outage | Operational coordination | System status, priorities | Ops call, email | IT Ops Director | CIO | Daily | Incident details | Conflicting actions, Competing priorities | SLA, KPI |
 | Mark Feldman | ITSM Lead | Mark@example.com | Incident, Service Degradation | Service management | Ticket, escalations | _ServiceNow_ | ITSM Lead | IT Ops Director | Continuous | Logging | Missed handoffs | Resolution time
 | Sofia Ramirez | Network Operations Manager | Sofia@example.com | Network Outage, Performance Degradation | Network stability, uptime, downtime | Connectivity issues | Teams chat, Ops call | Network Operations | IT Ops Director | Real-time | Access readiness | Misconfiguration 
-| Daniel Connors | Cloud Infrastructure Manager | Daniel@example.com | Cloud Incident, Capacity Threshold | Cost overruns, system downtime
+| Daniel Connors | Cloud Infrastructure Manager | Daniel@example.com | Cloud Incident, Capacity Threshold | Cloud reliability | Capacity, Outages | Ops Call | Cloud Manager | IT Ops Director | Real-time | Resource availability | Cost overruns, availability | availability
 | Evan Brooks | Systems Engineering Lead | Evan@example.com | Patch Cycle, Infrastructure Incident |
 | Linda Park | Endpoint Management Lead | Linda@example.com | Endpoint Compliance, Security Event | 
 | Noah Bennett | IAM Lead | Noah@example.com | Access Incident, Privilege Change |

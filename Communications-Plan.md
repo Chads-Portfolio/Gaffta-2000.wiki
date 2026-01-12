@@ -8,9 +8,13 @@ This communications plan defines who communicates what, when, how, and why durin
 - Enable consistent internal and external messaging
 - Reduce communication risk and ambiguity
 
-### Communications Matrix
+### IT Communications Matrix
 | Name | Role | Trigger | Objective | Message Focus | Channel | Owner | Approver | Cadence | Dependencies | Risks | Metrics
 |---|---|---|---|---|----|----|----|-----|----|----|----|
-| CISO | Executive decision-making | High severity incident | Phone, Secure Chat |
-| Legal Counsel | Regulatory guidance | Data breach | Email, Meeting |
-| SOC Manager | Incident containment | Security alert | Pager, Ticket |
+| Randy Khan | IT Operations Director | High severity incident | Phone, Secure Chat |
+| Mark Feldman | ITSM Lead | Data breach | Email, Meeting |
+| Sofia Ramirez | Network Operations Manager | Security alert | Pager, Ticket |
+| Daniel Connors | Cloud Infrastructure Manager
+| Evan Brooks | Systems Engineering Lead |
+| Linda Park | Endpoint Management Lead |
+| Noah Bennett | IAM Lead |

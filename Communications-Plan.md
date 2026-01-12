@@ -13,8 +13,9 @@ This communications plan defines who communicates what, when, how, and why durin
 |---|---|---|---|---|----|----|----|-----|----|----|----|
 | Randy Khan | IT Operations Director | Incident, Major Change, Outage | Phone, Secure Chat |
 | Mark Feldman | ITSM Lead | Incident, Service Degradation | Email, Meeting |
-| Sofia Ramirez | Network Operations Manager | Security alert | Pager, Ticket |
-| Daniel Connors | Cloud Infrastructure Manager
-| Evan Brooks | Systems Engineering Lead |
-| Linda Park | Endpoint Management Lead |
-| Noah Bennett | IAM Lead |
+| Sofia Ramirez | Network Operations Manager | Network Outage, Performance Degradation | Pager Ticket |
+| Daniel Connors | Cloud Infrastructure Manager | Cloud Incident, Capacity Threshold | 
+| Evan Brooks | Systems Engineering Lead | Patch Cycle, Infrastructure Incident |
+| Linda Park | Endpoint Management Lead | Endpoint Compliance, Security Event | 
+| Noah Bennett | IAM Lead | Access Incident, Privilege Change |
+| Derek Lawson | EUC | Workforce Disruption, Endpoint Incident | 

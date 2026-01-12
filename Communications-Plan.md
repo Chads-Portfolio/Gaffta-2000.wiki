@@ -11,7 +11,7 @@ This communications plan defines who communicates what, when, how, and why durin
 ### IT Communications Matrix
 | Name | Role | Trigger | Objective | Message Focus | Channel | Owner | Approver | Cadence | Dependencies | Risks | Metrics
 |---|---|---|---|---|----|----|----|-----|----|----|----|
-| Randy Khan | IT Operations Director | Incident, Major Change, Outage | Phone, Secure Chat |
+| Randy Khan | IT Operations Director | Incident, Major Change, Outage | Operational coordination | System status, priorities | Ops call, email | IT Ops Director | CIO | Daily | Incident details | Conflicting actions, Competing priorities | SLA, KPI |
 | Mark Feldman | ITSM Lead | Incident, Service Degradation | Email, Meeting |
 | Sofia Ramirez | Network Operations Manager | Network Outage, Performance Degradation | Pager Ticket |
 | Daniel Connors | Cloud Infrastructure Manager | Cloud Incident, Capacity Threshold | 

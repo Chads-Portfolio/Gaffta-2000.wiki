@@ -15,7 +15,7 @@ This communications plan defines who communicates what, when, how, and why durin
 | Mark Feldman | ITSM Lead | Mark@example.com | Incident, Service Degradation | Service management | Ticket, escalations | _ServiceNow_ | ITSM Lead | IT Ops Director | Continuous | Logging | Missed handoffs | Resolution time
 | Sofia Ramirez | Network Operations Manager | Sofia@example.com | Network Outage, Performance Degradation | Network stability, uptime, downtime | Connectivity issues | Teams chat, Ops call | Network Operations | IT Ops Director | Real-time | Access readiness | Misconfiguration 
 | Daniel Connors | Cloud Infrastructure Manager | Daniel@example.com | Cloud Incident, Capacity Threshold | Cloud reliability | Capacity, Outages | Ops Call | Cloud Manager | IT Ops Director | Real-time | Resource availability | Cost overruns, availability | availability
-| Evan Brooks | Systems Engineering Lead | Evan@example.com | Patch Cycle, Infrastructure Incident |
-| Linda Park | Endpoint Management Lead | Linda@example.com | Endpoint Compliance, Security Event | 
-| Noah Bennett | IAM Lead | Noah@example.com | Access Incident, Privilege Change |
-| Derek Lawson | EUC | Derek@example.com | Workforce Disruption, Endpoint Incident | 
+| Evan Brooks | Systems Engineering Lead | Evan@example.com | Patch Cycle, Infrastructure Incident | Platform integrity | Server health | Ops call | Systems Lead | IT Ops Director | Daily | OS and Core services | Configuration Drift | Resource stability | 
+| Linda Park | Endpoint Management Lead | Linda@example.com | Endpoint Compliance, Security Event | Device Readiness | Endpoint Compliance | Email | Endpoint Lead | IT Ops Director | Weekly | Policy and Controls updates | Non-compliance | Coverage
+| Noah Bennett | IAM Lead | Noah@example.com | Access Incident, Privilege Change | Access control | Identity issues, SSO | ITSM Lead | As needed | Role definitions | Access gaps
+| Derek Lawson | EUC | Derek@example.com | Workforce Disruption, Endpoint Incident | End-user productivity | User impact, remediation steps | ITSM updates, internal comms | ITSM Lead | Event-based | Device inventory, support capacity | User problems, issues | MTTR, ticket volume

@@ -7,7 +7,7 @@ The goal is to show **how governance knowledge is retrieved, validated, and expl
 
 ---
 
-## 🎯 Use Case
+## Use Case
 
 Enable an AI assistant to answer governance questions such as:
 - When is a model allowed to move to production?
@@ -18,7 +18,7 @@ All answers must be **traceable to approved governance documents**.
 
 ---
 
-## 📚 Source Documents (Governance Corpus)
+## Source Documents (Governance Corpus)
 
 | Document ID | Title | Description |
 |------------|-------|-------------|
@@ -29,7 +29,7 @@ All answers must be **traceable to approved governance documents**.
 
 ---
 
-## 🧩 Chunking Rules
+## Chunking Rules
 
 Documents are chunked to preserve **governance meaning**, not arbitrary token limits.
 
@@ -46,3 +46,18 @@ Documents are chunked to preserve **governance meaning**, not arbitrary token li
 Chunk ID: GOV‑001‑STAGE‑PROD‑01
 Text:
 "Models may only be promoted to production after successful completion of validation testing, documented risk assessment, and approval by the Model Risk Committee."
+
+### Metadata Schema
+Each chunk is stored with structured metadata to support filtering and traceability.
+
+chunk_id: string
+document_id: string
+document_title: string
+lifecycle_stage: [Ideation | Development | Validation | Deployment | Monitoring | Retirement]
+governance_domain: [Risk | Compliance | Security | Ethics]
+approval_authority: string
+control_type: [Preventive | Detective | Corrective]
+last_reviewed: date
+owner_role: string
+
+

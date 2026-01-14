@@ -46,11 +46,11 @@ Documents are chunked to preserve **governance meaning**, not arbitrary token li
 Chunk ID: GOV‑001‑STAGE‑PROD‑01
 Text:
 "Models may only be promoted to production after successful completion of validation testing, documented risk assessment, and approval by the Model Risk Committee."````
----
+
 ### Metadata Schema
 Each chunk is stored with structured metadata to support filtering and traceability.
 
-chunk_id: string
+````chunk_id: string
 document_id: string
 document_title: string
 lifecycle_stage: [Ideation | Development | Validation | Deployment | Monitoring | Retirement]
@@ -58,6 +58,6 @@ governance_domain: [Risk | Compliance | Security | Ethics]
 approval_authority: string
 control_type: [Preventive | Detective | Corrective]
 last_reviewed: date
-owner_role: string
+owner_role: string````
 
 
